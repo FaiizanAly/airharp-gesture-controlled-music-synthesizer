@@ -30,6 +30,12 @@
 </p>
 
 <p>
+  <a href="https://lnkd.in/p/gAEgfUS4" target="_blank">
+    <img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Watch_Demo_Video-Click_Here-69F5BA?style=for-the-badge&labelColor=150F0E" alt="Watch Demo Video" />
+  </a>
+</p>
+
+<p>
   <a href="#-features">✨ Features</a> •
   <a href="#-getting-started">🚀 Getting Started</a> •
   <a href="#-how-to-play">🎮 How to Play</a> •
@@ -74,7 +80,15 @@ Every note is synthesized live from scratch using **Karplus-Strong physical mode
 
 ---
 
-## 🗺️ Visual Workflow
+## 🗺️ Visual Workflow & Demo
+
+<div align="center">
+  <a href="https://lnkd.in/p/gAEgfUS4" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%8E%AC_Watch_AirHarp_Demo-View_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Watch AirHarp Demo" />
+  </a>
+</div>
+
+<br />
 
 ```mermaid
 flowchart LR
